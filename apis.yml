@@ -1,10 +1,8 @@
 aid: amazon-managed-prometheus
 name: Amazon Managed Service for Prometheus
-description: Amazon Managed Service for Prometheus is a serverless, Prometheus-compatible monitoring service
-  for container metrics. It automatically scales as your monitoring needs increase, works with open-source
-  tools, and integrates with Amazon EKS and other container environments. The service provides fully managed
-  workspaces, alert manager definitions, and rule group namespaces for Prometheus-compatible monitoring
-  at scale.
+description: Amazon Managed Service for Prometheus is a serverless, Prometheus-compatible monitoring service for container metrics. It automatically scales as your monitoring needs increase, works with
+  open-source tools, and integrates with Amazon EKS and other container environments. The service provides fully managed workspaces, alert manager definitions, and rule group namespaces for Prometheus-compatible
+  monitoring at scale.
 type: Index
 deliveryModel:
   model: saas
@@ -28,12 +26,13 @@ accessModel:
   gated_source:
   - onboarding
   label: Freemium · Self-serve signup
-  confidence: medium
+  confidence: high
   source:
   - plans
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-managed-prometheus.png
 tags:
@@ -52,131 +51,58 @@ url: https://raw.githubusercontent.com/api-evangelist/amazon-managed-prometheus/
 created: '2026-03-16'
 modified: '2026-09-16'
 specificationVersion: '0.23'
-apis:
-- aid: amazon-managed-prometheus:amazon-managed-prometheus-tags-api
-  name: Amazon Managed Service for Prometheus Tags API
-  description: The Tags API from Amazon Managed Service for Prometheus — 2 operation(s) for tags.
-  humanURL: https://aws.amazon.com/prometheus/
-  baseURL: https://aps.amazonaws.com
-  tags:
-  - Tags
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-managed-prometheus-tags-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/prometheus/latest/userguide/AMP-APIReference.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/prometheus/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/prometheus/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/prometheus/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-managed-prometheus-workspace-summary-schema.json
-  - type: JSONStructure
-    url: json-structure/amazon-managed-prometheus-workspace-summary-structure.json
-  - type: JSONLD
-    url: json-ld/amazon-managed-prometheus-context.jsonld
-- aid: amazon-managed-prometheus:amazon-managed-prometheus-workspaces-api
-  name: Amazon Managed Service for Prometheus Workspaces API
-  description: >-
-    The Workspaces API from Amazon Managed Service for Prometheus — 7 operation(s) for workspaces.
-  humanURL: https://aws.amazon.com/prometheus/
-  baseURL: https://aps.amazonaws.com
-  tags:
-  - Workspace
-  tags_raw:
-  - Workspaces
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-managed-prometheus-workspaces-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/prometheus/latest/userguide/AMP-APIReference.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/prometheus/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/prometheus/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/prometheus/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-managed-prometheus-workspace-summary-schema.json
-  - type: JSONStructure
-    url: json-structure/amazon-managed-prometheus-workspace-summary-structure.json
-  - type: JSONLD
-    url: json-ld/amazon-managed-prometheus-context.jsonld
-- aid: amazon-managed-prometheus:amazon-managed-prometheus-anomalydetectors-api
-  name: Amazon Managed Service for Prometheus Managed Prometheus Anomalydetectors API
-  description: >-
-    The Managed Prometheus Anomalydetectors API from Amazon Managed Service for Prometheus — 2 operation(s)
-    for managed prometheus anomalydetectors.
-  humanURL: https://aws.amazon.com/prometheus/
-  baseURL: https://aps.amazonaws.com
-  tags:
-  - Managed Prometheus Anomalydetectors
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-managed-prometheus-anomalydetectors-api-openapi.yml
-- aid: amazon-managed-prometheus:amazon-managed-prometheus-logging-api
-  name: Amazon Managed Service for Prometheus Managed Prometheus Logging API
-  description: >-
-    The Managed Prometheus Logging API from Amazon Managed Service for Prometheus — 1 operation(s) for
-    managed prometheus logging.
-  humanURL: https://aws.amazon.com/prometheus/
-  baseURL: https://aps.amazonaws.com
-  tags:
-  - Managed Prometheus Logging
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-managed-prometheus-logging-api-openapi.yml
-- aid: amazon-managed-prometheus:amazon-managed-prometheus-logging-configuration-api
-  name: Amazon Managed Service for Prometheus Managed Prometheus Logging Configuration API
-  description: >-
-    The Managed Prometheus Logging Configuration API from Amazon Managed Service for Prometheus — 1 operation(s)
-    for managed prometheus logging configuration.
-  humanURL: https://aws.amazon.com/prometheus/
-  baseURL: https://aps.amazonaws.com
-  tags:
-  - Managed Prometheus Logging Configuration
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-managed-prometheus-logging-configuration-api-openapi.yml
-- aid: amazon-managed-prometheus:amazon-managed-prometheus-operations-api
-  name: Amazon Managed Service for Prometheus Managed Prometheus Operations API
-  description: >-
-    The Managed Prometheus Operations API from Amazon Managed Service for Prometheus — 2 operation(s)
-    for managed prometheus operations.
-  humanURL: https://aws.amazon.com/prometheus/
-  baseURL: https://aps.amazonaws.com
-  tags:
-  - Managed Prometheus Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-managed-prometheus-operations-api-openapi.yml
-- aid: amazon-managed-prometheus:amazon-managed-prometheus-policy-api
-  name: Amazon Managed Service for Prometheus Managed Prometheus Policy API
-  description: >-
-    The Managed Prometheus Policy API from Amazon Managed Service for Prometheus — 1 operation(s) for
-    managed prometheus policy.
-  humanURL: https://aws.amazon.com/prometheus/
-  baseURL: https://aps.amazonaws.com
-  tags:
-  - Managed Prometheus Policy
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-managed-prometheus-policy-api-openapi.yml
-- aid: amazon-managed-prometheus:amazon-managed-prometheus-scrapers-api
-  name: Amazon Managed Service for Prometheus Managed Prometheus Scrapers API
-  description: >-
-    The Managed Prometheus Scrapers API from Amazon Managed Service for Prometheus — 2 operation(s) for
-    managed prometheus scrapers.
-  humanURL: https://aws.amazon.com/prometheus/
-  baseURL: https://aps.amazonaws.com
-  tags:
-  - Managed Prometheus Scrapers
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-managed-prometheus-scrapers-api-openapi.yml
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
 common:
+- type: Spectral
+  url: rules/amazon-managed-prometheus-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-managed-prometheus-rules.yml
+- type: Spectral
+  url: rules/amazon-managed-prometheus-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-managed-prometheus-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-managed-prometheus-data-model.yml
+- type: CLI
+  url: cli/amazon-managed-prometheus-cli.yml
+- type: ChangeLog
+  url: changelog/amazon-managed-prometheus-changelog.yml
+- type: Idempotency
+  url: conventions/amazon-managed-prometheus-conventions.yml
+- type: Conventions
+  url: conventions/amazon-managed-prometheus-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: ErrorCatalog
+  url: errors/amazon-managed-prometheus-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-managed-prometheus-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-managed-prometheus-llms.txt
+- type: ToolCrosswalk
+  url: mcp/amazon-managed-prometheus-tool-crosswalk.yml
+- type: MCPServer
+  url: mcp/amazon-managed-prometheus-mcp.yml
+- type: SecurityTxt
+  url: well-known/amazon-managed-prometheus-security.txt
+- type: WellKnown
+  url: well-known/amazon-managed-prometheus-well-known.yml
+- type: Hosts
+  url: hosts/amazon-managed-prometheus-hosts.yml
+- type: Vendors
+  url: vendors/amazon-managed-prometheus-vendors.yml
+- type: SDKs
+  url: packages/amazon-managed-prometheus-packages.yml
+- type: Packages
+  url: packages/amazon-managed-prometheus-packages.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
 - type: Plans
   url: plans/amazon-managed-prometheus-plans-pricing.yml
 - type: RateLimits
@@ -268,6 +194,195 @@ common:
     description: Use native Prometheus Alertmanager configuration for alert routing and notification.
 - type: Integrations
   url: https://aws.amazon.com/partners/
+- type: UsageTerms
+  url: terms/amazon-managed-prometheus-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-managed-prometheus-compliance.yml
+apis:
+- aid: amazon-managed-prometheus:amazon-managed-prometheus-tags-api
+  name: Amazon Managed Service for Prometheus Tags API
+  description: The Tags API from Amazon Managed Service for Prometheus — 2 operation(s) for tags.
+  humanURL: https://aws.amazon.com/prometheus/
+  baseURL: https://aps.{region}.amazonaws.com
+  tags:
+  - Tags
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-managed-prometheus-tags-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/prometheus/latest/userguide/AMP-APIReference.html
+  - type: Pricing
+    url: https://aws.amazon.com/prometheus/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/prometheus/faqs/
+  - type: JSONStructure
+    url: json-structure/amazon-managed-prometheus-workspace-summary-structure.json
+  - type: JSONLD
+    url: json-ld/amazon-managed-prometheus-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-tag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-list-tags-for-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-list-tags-for-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-tag-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-untag-resource-response-schema.json
+- aid: amazon-managed-prometheus:amazon-managed-prometheus-workspaces-api
+  name: Amazon Managed Service for Prometheus Workspaces API
+  description: The Workspaces API from Amazon Managed Service for Prometheus — 7 operation(s) for workspaces.
+  humanURL: https://aws.amazon.com/prometheus/
+  baseURL: https://aps.{region}.amazonaws.com
+  tags:
+  - Workspace
+  tags_raw:
+  - Workspaces
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-managed-prometheus-workspaces-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/prometheus/latest/userguide/AMP-APIReference.html
+  - type: Pricing
+    url: https://aws.amazon.com/prometheus/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/prometheus/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-workspace-summary-schema.json
+  - type: JSONStructure
+    url: json-structure/amazon-managed-prometheus-workspace-summary-structure.json
+  - type: JSONLD
+    url: json-ld/amazon-managed-prometheus-context.jsonld
+- aid: amazon-managed-prometheus:amazon-managed-prometheus-anomalydetectors-api
+  name: Amazon Managed Service for Prometheus Managed Prometheus Anomalydetectors API
+  description: The Managed Prometheus Anomalydetectors API from Amazon Managed Service for Prometheus — 2 operation(s) for managed prometheus anomalydetectors.
+  humanURL: https://aws.amazon.com/prometheus/
+  baseURL: https://aps.{region}.amazonaws.com
+  tags:
+  - Managed Prometheus Anomalydetectors
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-managed-prometheus-anomalydetectors-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-create-anomaly-detector-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-put-anomaly-detector-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-list-anomaly-detectors-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-create-anomaly-detector-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-put-anomaly-detector-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-delete-anomaly-detector-request-schema.json
+- aid: amazon-managed-prometheus:amazon-managed-prometheus-logging-api
+  name: Amazon Managed Service for Prometheus Managed Prometheus Logging API
+  description: The Managed Prometheus Logging API from Amazon Managed Service for Prometheus — 1 operation(s) for managed prometheus logging.
+  humanURL: https://aws.amazon.com/prometheus/
+  baseURL: https://aps.{region}.amazonaws.com
+  tags:
+  - Managed Prometheus Logging
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-managed-prometheus-logging-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-create-query-logging-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-update-query-logging-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-delete-query-logging-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-describe-query-logging-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-describe-query-logging-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-create-query-logging-configuration-response-schema.json
+- aid: amazon-managed-prometheus:amazon-managed-prometheus-logging-configuration-api
+  name: Amazon Managed Service for Prometheus Managed Prometheus Logging Configuration API
+  description: The Managed Prometheus Logging Configuration API from Amazon Managed Service for Prometheus — 1 operation(s) for managed prometheus logging configuration.
+  humanURL: https://aws.amazon.com/prometheus/
+  baseURL: https://aps.{region}.amazonaws.com
+  tags:
+  - Managed Prometheus Logging Configuration
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-managed-prometheus-logging-configuration-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-describe-scraper-logging-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-update-scraper-logging-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-delete-scraper-logging-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-describe-scraper-logging-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-update-scraper-logging-configuration-response-schema.json
+- aid: amazon-managed-prometheus:amazon-managed-prometheus-operations-api
+  name: Amazon Managed Service for Prometheus Managed Prometheus Operations API
+  description: The Managed Prometheus Operations API from Amazon Managed Service for Prometheus — 2 operation(s) for managed prometheus operations.
+  humanURL: https://aws.amazon.com/prometheus/
+  baseURL: https://aps.{region}.amazonaws.com
+  tags:
+  - Managed Prometheus Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-managed-prometheus-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-update-workspace-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-get-default-scraper-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-describe-workspace-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-describe-workspace-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-update-workspace-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-get-default-scraper-configuration-request-schema.json
+- aid: amazon-managed-prometheus:amazon-managed-prometheus-policy-api
+  name: Amazon Managed Service for Prometheus Managed Prometheus Policy API
+  description: The Managed Prometheus Policy API from Amazon Managed Service for Prometheus — 1 operation(s) for managed prometheus policy.
+  humanURL: https://aws.amazon.com/prometheus/
+  baseURL: https://aps.{region}.amazonaws.com
+  tags:
+  - Managed Prometheus Policy
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-managed-prometheus-policy-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-put-resource-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-delete-resource-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-describe-resource-policy-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-put-resource-policy-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-describe-resource-policy-request-schema.json
+- aid: amazon-managed-prometheus:amazon-managed-prometheus-scrapers-api
+  name: Amazon Managed Service for Prometheus Managed Prometheus Scrapers API
+  description: The Managed Prometheus Scrapers API from Amazon Managed Service for Prometheus — 2 operation(s) for managed prometheus scrapers.
+  humanURL: https://aws.amazon.com/prometheus/
+  baseURL: https://aps.{region}.amazonaws.com
+  tags:
+  - Managed Prometheus Scrapers
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-managed-prometheus-scrapers-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-create-scraper-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-list-scrapers-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-update-scraper-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-list-scrapers-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-update-scraper-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-prometheus-create-scraper-response-schema.json
 integrations:
 - name: Partner Programs
 - name: Resources
@@ -277,8 +392,10 @@ integrations:
 - name: AWS Partner Central
 - name: Partner Paths
 - name: co-sell with AWS
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
 x-parent: amazon-web-services
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 8
+  pass: local-v6
