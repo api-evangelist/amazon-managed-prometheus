@@ -336,11 +336,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-create-anomaly-detector-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-create-anomaly-detector-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-create-logging-configuration-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -348,11 +348,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-create-query-logging-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-create-query-logging-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-create-rule-groups-namespace-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -360,11 +360,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-create-scraper-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-create-scraper-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-create-workspace-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -375,23 +375,23 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-delete-anomaly-detector-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-delete-logging-configuration-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-delete-query-logging-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-delete-resource-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-delete-rule-groups-namespace-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-delete-scraper-logging-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-delete-workspace-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -408,17 +408,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-describe-query-logging-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-describe-query-logging-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-describe-resource-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-describe-resource-policy-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-describe-rule-groups-namespace-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -426,17 +426,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-describe-scraper-logging-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-describe-scraper-logging-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-describe-workspace-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-describe-workspace-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-describe-workspace-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -444,11 +444,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-get-default-scraper-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-get-default-scraper-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-idempotency-token-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -456,8 +456,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-list-anomaly-detectors-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-list-rule-groups-namespaces-request-max-results-integer-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -468,11 +468,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-list-scrapers-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-list-scrapers-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-list-tags-for-resource-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -510,17 +510,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-put-anomaly-detector-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-put-anomaly-detector-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-put-resource-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-put-resource-policy-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-put-rule-groups-namespace-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -597,29 +597,29 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-update-query-logging-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-update-scraper-logging-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-update-scraper-logging-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-update-scraper-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-update-scraper-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-update-workspace-alias-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-prometheus-update-workspace-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-update-workspace-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-managed-prometheus-uri-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -893,6 +893,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -957,6 +960,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   llms/amazon-managed-prometheus-llms-provenance.yml:
